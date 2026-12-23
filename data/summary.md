@@ -1,8 +1,8 @@
 # smart-money scoreboard (PAPER ONLY)
 
-Updated: 2026-12-22 22:38 UTC
+Updated: 2026-12-23 02:55 UTC
 
-Trades: 937 | Settled: 0 | Open: 937
+Trades: 956 | Settled: 0 | Open: 956
 Win rate: 0% | P/L: $+0.00 on $0 risked
 Verdict: need 50+ settled
 
